@@ -1,0 +1,22 @@
+name: A rule is wrong or unclear
+description: Something in the process, a template or a sample does not hold up
+labels: [rule]
+body:
+  - type: input
+    id: where
+    attributes: { label: Where, description: "File and section or task label", placeholder: "templates/02, section 1 / S2-T6 / examples/core-lookup/turn.mjs" }
+    validations: { required: true }
+  - type: textarea
+    id: problem
+    attributes: { label: What is wrong or unclear, description: "What it says, and what happens or could happen instead" }
+    validations: { required: true }
+  - type: textarea
+    id: suggestion
+    attributes: { label: What would fix it }
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Before you post
+      options:
+        - { label: "This contains no real data, keys, or company and customer names", required: true }
+        - { label: "This is not a way to reach someone else's data (report that privately, see SECURITY)", required: true }

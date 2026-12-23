@@ -1,0 +1,12 @@
+{
+  "name": "internal-ai-assistant",
+  "description": "The internal-ai-assistant skill: a gated process for building a read-only, permission-aware AI assistant.",
+  "owner": { "name": "Nguyễn Trung Tâm", "url": "https://github.com/nguyentrungtamwork-hue" },
+  "plugins": [
+    {
+      "name": "internal-ai-assistant",
+      "source": "./",
+      "description": "Seven steps, each with a gate, for adding an AI chat to internal software without leaking one person's data to another."
+    }
+  ]
+}

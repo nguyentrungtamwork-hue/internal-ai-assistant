@@ -1,0 +1,10 @@
+{
+  "name": "internal-ai-assistant",
+  "version": "1.0.0",
+  "description": "A gated process for building a read-only AI assistant inside internal software, where each person gets answers only from the data they may see. Asks before it builds.",
+  "author": { "name": "Nguyễn Trung Tâm", "url": "https://github.com/nguyentrungtamwork-hue" },
+  "homepage": "https://github.com/nguyentrungtamwork-hue/internal-ai-assistant",
+  "repository": "https://github.com/nguyentrungtamwork-hue/internal-ai-assistant",
+  "license": "Apache-2.0",
+  "keywords": ["rag", "permissions", "rbac", "row-level-security", "internal-tools", "evals", "ai-assistant"]
+}

@@ -1,0 +1,33 @@
+name: tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        node: ["22.16.0", "24"]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Sample code for the core
+        run: node --test
+        working-directory: examples/core-lookup
+      - name: Sample code for M1
+        run: node --test
+        working-directory: examples/m1-retrieval
+      - name: Links, figures and quoted output in the documents
+        run: node scripts/check-docs.mjs
+      - name: The copies inside the skill are up to date
+        run: node scripts/sync-skill.mjs --check

@@ -1,0 +1,22 @@
+name: I ran this for real
+description: You tried a rule, gate or template on an actual project
+labels: [field report]
+body:
+  - type: input
+    id: rule
+    attributes: { label: Which rule, gate or template, placeholder: "Gate 3 / M1 principle 13 †" }
+    validations: { required: true }
+  - type: dropdown
+    id: result
+    attributes: { label: Result, options: ["It held", "It failed", "It held after a change", "We could not check it"] }
+    validations: { required: true }
+  - type: textarea
+    id: story
+    attributes: { label: What happened, description: "The kind of system, what you did, what you saw. Invented names and figures only." }
+    validations: { required: true }
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Before you post
+      options:
+        - { label: "This contains no real data, keys, or company and customer names", required: true }

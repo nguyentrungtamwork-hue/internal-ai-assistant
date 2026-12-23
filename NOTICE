@@ -1,0 +1,7 @@
+internal-ai-assistant: a gated process for building an AI assistant embedded in
+internal software.
+Copyright 2026 Nguyễn Trung Tâm
+
+Risk item codes LLM01 to LLM10 follow "OWASP Top 10 for LLM Applications 2025"
+(https://genai.owasp.org/llm-top-10/), licensed CC BY-SA 4.0. This process uses
+only the item codes and the link; risk names and descriptions are its own.
