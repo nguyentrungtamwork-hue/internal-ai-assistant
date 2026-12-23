@@ -1,5 +1,7 @@
 # Internal AI assistant: a gated build process
 
+[![tests](https://github.com/nguyentrungtamwork-hue/internal-ai-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/nguyentrungtamwork-hue/internal-ai-assistant/actions/workflows/ci.yml) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+
 **Add an AI chat to your internal software without leaking one person's data to another.**
 
 A step-by-step process with **7 gates** (checks you must pass before the next step), **9 fill-in templates**, runnable samples, and an [Agent Skill](https://agentskills.io) that walks Claude Code through all of it.
